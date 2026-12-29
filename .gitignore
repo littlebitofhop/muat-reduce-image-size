@@ -1,0 +1,14 @@
+# Never commit photos: they could be real ID documents
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.heic
+*.HEIC
+*.heif
+*.webp
+*.pdf
+
+.DS_Store
